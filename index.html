@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modas María & Millán Boutique</title>
+</head>
+<body>
+    <!-- cabecera -->
+    <header>
+        <!-- logo y nombre -->
+        <a href="index.html" class="logo" aria-label="Modas María & Millán Boutique, inicio">
+        <img src="img/logo.png" alt="" width="92" height="92">
+        <span class="marca">
+            <span class="marca-sup">MODAS</span>
+            <span class="marca-nombre">María &amp; Millán</span>
+            <span class="marca-inf">BOUTIQUE</span>
+        </span>
+        </a>
+        <!-- menu principal-->
+        <nav class="nav" aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
+                <li><a href="mujer.html">Mujer</a></li>
+                <li><a href="hombre.html">Hombre</a></li>
+            </ul>
+            <button type="button" aria-label="Ver carrito">
+                <img src="img/carrito.png" alt="" width="18" height="18">
+            </button>
+        </nav>
+    </header>
+    <main>
+        <!-- contenido principal - banner -->
+        <section class="banner" aria-labelledby="titulo-banner">
+            <div class="banner-texto">
+                <h1 id="titulo-banner">Moda, comodidad y cuidado para tu piel</h1>
+                <hr>
+                <p>Prendas suaves, naturales y elegantes para que te sientas bien</p>
+                <a href="coleccion.html" class="boton">Ver colección</a>
+            </div>
+            <div>
+                <img src="img/tienda.png" alt="Imagen de la tienda" width="600" height="400">
+            </div>
+        </section>
+    </main>
+    <!-- novedades -->
+     <section class="novedades" aria-labelledby="titulo-novedades">
+        <h2 id="titulo-novedades">Novedades</h2>
+
+        <ul class="productos">
+            <li>
+            <article class="producto">
+                <div class="producto-foto">
+                <span class="etiqueta">NOVEDAD</span>
+                <img src="img/camiseta-lino-suave.jpg" alt="Camiseta Lino Suave en color crema" loading="lazy">
+                </div>
+                <h3>Camiseta Lino Suave</h3>
+                <p class="descripcion">100% algodón orgánico hipoalergénico</p>
+                <p class="precio">29,90 €</p>
+            </article>
+            </li>
+    </section>
+</body>
+</html>
