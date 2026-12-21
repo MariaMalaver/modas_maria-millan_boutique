@@ -1,0 +1,120 @@
+/* Estilos de las paginas de Mujer y Hombre.
+   La cabecera, el pie y los margenes salen de styles.css */
+
+/* titulo */
+.intro h1 {
+  font-size: 46px;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.intro p {
+  font-size: 14px;
+}
+
+.intro hr {
+  width: 65px;
+  border: none;
+  border-top: 2px solid #d9b86c;
+  margin: 14px 0 33px;
+}
+
+/* categorias a la izquierda y productos a la derecha */
+.catalogo {
+  display: flex;
+  gap: 37px;
+}
+
+.categorias {
+  width: 178px;
+  flex-shrink: 0;
+  border-right: 1px solid #d9b86c;
+  padding-top: 8px;
+}
+
+.categorias li {
+  font-size: 14px;
+  line-height: 20px;
+  margin-bottom: 18px;
+}
+
+.categorias a:hover,
+.categorias .activa {
+  color: #7d4c45;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+/* 3 productos por fila */
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 265px));
+  gap: 42px 36px;
+  flex: 1;
+  align-content: start;
+}
+
+.rejilla .producto {
+  width: 100%;
+}
+
+/* hueco de la foto */
+.rejilla .producto-foto {
+  height: 333px;
+  background-color: #f1ece2;
+}
+
+.rejilla .producto-foto img {
+  height: 333px;
+}
+
+.rejilla h3 {
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.rejilla .descripcion {
+  font-size: 12px;
+  line-height: 22px;
+}
+
+.rejilla .precio {
+  min-width: 115px;
+  line-height: 24px;
+  margin-bottom: 0;
+  color: #7d4c45;
+}
+
+main {
+  margin-bottom: 70px;
+}
+
+/* tablet */
+@media (max-width: 1000px) {
+  .rejilla {
+    grid-template-columns: repeat(2, minmax(0, 265px));
+  }
+}
+
+/* movil: las categorias pasan arriba */
+@media (max-width: 600px) {
+  .catalogo {
+    flex-direction: column;
+  }
+
+  .categorias {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #d9b86c;
+  }
+
+  .categorias ul {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 20px;
+  }
+
+  .rejilla {
+    grid-template-columns: minmax(0, 265px);
+  }
+}
