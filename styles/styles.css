@@ -30,8 +30,6 @@ h1, h2, h3 {
   color: #7d4c45;
 }
 
-
-/* ===== CABECERA ===== */
 header {
   display: flex;
   justify-content: space-between;
